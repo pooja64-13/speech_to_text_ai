@@ -21,13 +21,12 @@ This project is a simple AI-based speech-to-text system that converts audio reco
 ## Project Structure
 
 speech_to_text_ai/
-│
-├── audio/
-├── output/
-├── transcribe.py
-├── requirements.txt
-├── .gitignore
-└── README.md
+audio/
+output/
+transcribe.py
+requirements.txt
+.gitignore
+README.md
 
 ## How It Works
 
