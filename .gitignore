@@ -1,3 +1,9 @@
 venv/
+.venv/
 __pycache__/
 *.pyc
+.env
+.streamlit/secrets.toml
+output/*.txt
+.DS_Store
+Thumbs.db

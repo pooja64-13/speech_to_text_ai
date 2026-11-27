@@ -47,11 +47,15 @@ pip install -r requirements.txt
 
 python transcribe.py
 
-Sample Output
+## Sample Input
+
+The repository includes a sample AI-generated audio file used to demonstrate the speech-to-text functionality.
+
+## Sample Output
 
 The system successfully converts spoken audio into text and saves the generated transcription.
 
-Future Improvements
+## Future Improvements
 Support multiple audio formats
 Add a graphical/web interface
 Add language selection
